@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="AddressBook.Application/Address_Book.Application.csproj" />
+  <Project Path="AddressBook.Domain.Models/Address_Book.Domain.Models.csproj" />
+  <Project Path="AddressBook.Domain/Address_Book.Domain.csproj" />
+  <Project Path="AddressBook.Infrastructure/Address_Book.Infrastructure.csproj" />
+  <Project Path="Address_Book/Address_Book.csproj" />
+</Solution>
